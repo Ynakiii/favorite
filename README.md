@@ -52,7 +52,7 @@ The MP3 in `public/assets/audio/` is included in the GitHub Pages build. To chan
 3. Open **Actions → Deploy WILLUBEMINE → Run workflow** if the first push happened before Pages was enabled. Later pushes to `main` deploy automatically.
 4. Open the URL shown on the deployment run. For a project repository it is `https://YOUR-GITHUB-USERNAME.github.io/WILLUBEMINE/`.
 
-If you rename the repository, change `base` in `vite.config.ts` to the new repository path with leading and trailing slashes, then rebuild. For a root-level site or custom domain, use `/`. [Vite’s GitHub Pages deployment guide](https://vite.dev/guide/static-deploy#github-pages)
+GitHub Actions reads the current repository name when setting the Pages path. Run the workflow again after renaming the repository, then use the URL shown on the deployment run. Local development defaults to `/WILLUBEMINE/`. For a root-level site or custom domain, set `base` in `vite.config.ts` to `/`. [Vite’s GitHub Pages deployment guide](https://vite.dev/guide/static-deploy#github-pages)
 
 ## Privacy
 
@@ -60,7 +60,7 @@ Anyone with the GitHub Pages URL can open the site and its deployed photos. The 
 
 ## Troubleshooting
 
-- **Blank site or missing images** — Check the repository path and capitalization in `vite.config.ts`. Open the full URL ending in `/WILLUBEMINE/` and preview a fresh build.
+- **Blank site or missing images** — Open the full URL shown in the latest Pages deployment. If the repository was renamed, rerun the workflow to build with the new path.
 - **Music is unavailable** — Confirm that the configured file is present and playable, restart the server or rebuild, then tap play.
 - **Share opens a copy field** — The browser could not offer a share sheet or write to the clipboard. The text in the field can be selected and copied manually.
 - **Deployment fails** — Check the workflow log for the failing step and confirm that Pages is configured to use GitHub Actions.
