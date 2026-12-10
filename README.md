@@ -43,7 +43,7 @@ Edit the letter, proposal, and response messages in `personalization.ts`. If you
 
 When present, `public/assets/audio/favorite-girl.mp3` is detected when Vite starts or builds. The local copy was converted from the supplied AAC. It begins only after a play request or gift-opening tap. Play, pause, mute, and volume settings are available through the record player. Without a file, the site displays its music fallback and makes no audio request.
 
-The local MP3 is ignored by Git. To deploy with audio, include a copy you are authorized to publish, remove the matching ignore entry, and commit the file. Use the `music` settings in `personalization.ts` to change the displayed track, artist, or default volume. Set `music.source` to `null` for silent playback. Restart Vite and rebuild after adding or removing the audio file.
+The MP3 in `public/assets/audio/` is included in the GitHub Pages build. To change the soundtrack, replace it with a copy you are authorized to publish and update the title, artist, or default volume in `personalization.ts`. Set `music.source` to `null` for silent playback. Restart Vite and rebuild after adding or removing the audio file.
 
 ## Publish on GitHub Pages
 
