@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.local
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+# Preserved originals. The site uses optimized copies in public/assets.
+/images/
+/audio/
+/public/assets/audio/favorite-girl.mp3
